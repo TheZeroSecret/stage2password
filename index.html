@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مرحله دوم - بازی سایبری</title>
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #00ffcc;
+      font-family: 'Vazirmatn', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      text-align: center;
+    }
+    input[type="password"] {
+      padding: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      background-color: #222;
+      color: #00ffcc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      background-color: #00ffcc;
+      border: none;
+      border-radius: 5px;
+      color: #000;
+      cursor: pointer;
+    }
+    #result {
+      margin-top: 30px;
+    }
+  <a href="https://ibb.co/LX33XYZM"><img src="https://i.ibb.co/mV33Vbcm/file-00000000de4c61f9a634688063160fa5.png" alt="file-00000000de4c61f9a634688063160fa5" border="0"></a>
+      max-width: 90%;
+      margin-top: 20px;
+      border: 2px solid #00ffcc;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>رمز مرحله ۲ را وارد کن</h2>
+<p>رمز عدد می‌باشد.</p>
+  <input type="password" id="codeInput" placeholder="رمز عبور...">
+  <button onclick="checkCode()">بررسی</button>
+  <div id="result"></div>
+
+  <script>
+    function checkCode() {
+      const input = document.getElementById('codeInput').value.trim();
+      const resultDiv = document.getElementById('result');
+      if (input === "8139") {
+        resultDiv.innerHTML = `
+          <h3 style="font-size: 25px;">درسته! تونستی رمز دوربین های مدار بسته رو پیدا کنی.</h3>
+          <p style="margin-top:20px; font-size: 24px;">به عکس دوربین های مداربسته دقت کن!</p>
+         <a href="https://ibb.co/LX33XYZM"><img src="https://i.ibb.co/mV33Vbcm/file-00000000de4c61f9a634688063160fa5.png" alt="file-00000000de4c61f9a634688063160fa5" border="0"></a>
+          <p style="margin-top:20px; font-size: 22px;">
+          طبق مستندات منابعی مثل نیویورک‌تایمز، احتمالاً یک عامل انسانی — یک مهندس هلندی‌الاصل که برای یک پیمانکار مرتبط با پروژه کار می‌کرد — ویروس را از طریق یک فلش USB به شبکه منتقل کرده است.
+          این حمله یکی از اولین نمونه‌های جنگ سایبری واقعی در دنیاست.
+          </p>
+        `;
+      } else {
+        resultDiv.innerHTML = "<p style='color:red;'>رمز اشتباه است. دوباره تلاش کن.</p>";
+      }
+    }
+  </script>
+</body>
+</html>
